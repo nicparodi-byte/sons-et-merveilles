@@ -5,6 +5,14 @@ import HomeCases from '@/components/HomeCases'
 import PortesSection from '@/components/PortesSection'
 import ContactForm from '@/components/ContactForm'
 
+// Balise de vérification du profil d'établissement (page d'accueil uniquement).
+// Le titre et la description restent ceux de app/layout.js.
+export const metadata = {
+  other: {
+    'business-profile-verification': 'QxVldVq5r8gBDGUFRbrtlZAs3imc7s_u9PyAz12lC6M',
+  },
+}
+
 export default function HomePage() {
   return (
     <main>
