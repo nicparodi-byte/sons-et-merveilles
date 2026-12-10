@@ -9,7 +9,7 @@ import TeaserVideo from '@/components/TeaserVideo'
 const FEATURED = [
   {
     slug: 'parasport-ils-ont-ose',
-    tag: 'Reportage terrain + teaser vidéo',
+    tag: 'Audio + Vidéo',
     enjeu: 'Faire rayonner la marque employeur en allant à la rencontre de para-sportifs.',
     statValue: '2 millions',
     statLabel: 'de vues sur Instagram',
@@ -19,12 +19,16 @@ const FEATURED = [
   },
   {
     slug: 'podcast-Apicil',
+    tag: 'Documentaires Audio',
+    ribbon: 'Prix Or',
     enjeu: 'Incarner un engagement pour la santé des femmes à travers des parcours de soins.',
-    statValue: '2',
-    statLabel: 'documentaires immersifs tournés à Lyon et Marseille',
+    statValue: 'Prix Or',
+    statTop: true, // texte sur 2 lignes : aligné en haut du chiffre pour garder la ligne de séparation alignée
+    statLabel: 'Play Awards 2026, Podcast Santé, pour le podcast « Endométriose »',
   },
   {
     slug: 'pierre-fabre-et-si-je-manquais-de-fer',
+    tag: 'Récit Audio',
     enjeu: "Rendre une réalité médicale accessible en l'inscrivant dans le quotidien.",
     statValue: '19 000',
     statLabel: 'écoutes · récit en 4 épisodes',
@@ -104,19 +108,20 @@ export default async function HomeCases() {
                 />
               )}
               {(c.tag || c.format) && <span className="home-case-tag">{c.tag || c.format}</span>}
+              {c.ribbon && <span className="home-case-ribbon" aria-hidden="true">{c.ribbon}</span>}
             </div>
             <div className="home-case-body">
               <div className="home-case-client">{c.client}</div>
               <h3 className="home-case-title">{c.podcastName}</h3>
               <p className="home-case-enjeu">{c.enjeu}</p>
-              <div className="home-case-stat">
+              <div className={`home-case-stat${c.statTop ? ' home-case-stat--top' : ''}`}>
                 <span className="home-case-stat-num">{c.statValue}</span>
                 <span className="home-case-stat-label">{c.statLabel}</span>
               </div>
               {c.video ? (
                 <Link href={c.href} className="home-case-cta">{c.cta}</Link>
               ) : (
-                <span className="home-case-cta">Lire l&apos;étude de cas →</span>
+                <span className="home-case-cta">En savoir plus →</span>
               )}
             </div>
           </TiltCard>

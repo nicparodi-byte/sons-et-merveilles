@@ -55,10 +55,10 @@ export default function HomePage() {
       <section className="manifesto reveal" id="about" aria-labelledby="about-heading">
         <h2 className="manifesto-title" id="about-heading">L&apos;art du récit</h2>
         <p className="manifesto-line" style={{ '--l': 0 }}>
-          Sons &amp; Merveilles construit des récits qui donnent une place centrale <em>au vécu humain.</em>
+          Sons &amp; Merveilles construit des récits qui s&apos;appuient <em>sur le vécu humain.</em>
         </p>
         <p className="manifesto-line" style={{ '--l': 1 }}>
-          Nous croyons qu&apos;en rendant les sujets concrets et sensibles, nous les rendons <em>plus mémorables.</em>
+          Nous croyons qu&apos;en rendant vos sujets concrets et sensibles, nous les rendons <em>plus mémorables.</em>
         </p>
       </section>
 

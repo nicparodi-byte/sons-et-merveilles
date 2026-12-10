@@ -1946,6 +1946,14 @@ h1.page-title em {
   position: absolute; top: 14px; left: 14px; background: var(--yellow); color: var(--black);
   font-size: .62rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 6px 10px;
 }
+/* Bandeau en diagonale, coin haut droit */
+.home-case-ribbon {
+  position: absolute; top: 20px; right: -50px; z-index: 2; width: 170px;
+  transform: rotate(45deg); background: var(--red); color: var(--white);
+  text-align: center; padding: 7px 0 5px;
+  font-family: var(--font-bebas), 'Bebas Neue', sans-serif; font-size: 1.15rem; line-height: 1; letter-spacing: .14em;
+  box-shadow: 0 6px 16px rgba(0,0,0,.35);
+}
 .home-case-body { display: flex; flex-direction: column; gap: 12px; flex: 1; padding: 24px; }
 .home-case-client { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(247,244,238,.5); }
 .home-case-title { font-family: var(--font-playfair), 'Playfair Display', serif; font-style: italic; font-weight: 400; font-size: 1.35rem; line-height: 1.2; }
@@ -1953,6 +1961,8 @@ h1.page-title em {
 .home-case-stat { display: flex; align-items: baseline; gap: 12px; margin-top: auto; padding-top: 16px; border-top: 1px solid rgba(247,244,238,.12); }
 .home-case-stat-num { font-family: var(--font-bebas), 'Bebas Neue', sans-serif; font-size: 2.25rem; line-height: 1; color: var(--yellow); white-space: nowrap; }
 .home-case-stat-label { flex: 1; font-size: .8rem; line-height: 1.35; color: rgba(247,244,238,.65); }
+.home-case-stat--top { align-items: flex-start; }
+.home-case-stat--top .home-case-stat-label { padding-top: 1px; }
 .home-case-cta { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; transition: color .2s; }
 .home-case:hover .home-case-cta { color: var(--yellow); }
 @media (max-width: 860px) {
